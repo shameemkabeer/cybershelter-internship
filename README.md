@@ -33,5 +33,6 @@
 | [Day 10](week-2/day-10/) | Routing, Switching, ARP & VLANs |
 | [Day 11](week-2/day-11/) | DNS & DHCP Deep Dive — report & lecture notes |
 | [Day 12](week-2/day-12/) | Wireshark & Packet Analysis — report & lecture notes |
+| [Day 13](week-2/day-13/) | Network Services, Ports & Nmap |
 
 All work is done in a personal lab (VirtualBox + Kali Linux) against authorised practice targets only. No company or client data is stored in this repository.
