@@ -12,7 +12,7 @@
 | Week | Focus | Status |
 |---|---|---|
 | [Week 1](week-1/) | OS & Hardware Deep Dive | Completed |
-| [Week 2](week-2/) | Networking Fundamentals | In progress |
+| [Week 2](week-2/) | Networking Fundamentals | Completed |
 
 ### Week 1 — OS & Hardware Deep Dive
 | Day | Topic |
@@ -34,5 +34,6 @@
 | [Day 11](week-2/day-11/) | DNS & DHCP Deep Dive — report & lecture notes |
 | [Day 12](week-2/day-12/) | Wireshark & Packet Analysis — report & lecture notes |
 | [Day 13](week-2/day-13/) | Network Services, Ports & Nmap |
+| [Final Report](week-2/final-submission/) | Week 2 consolidated summary |
 
 All work is done in a personal lab (VirtualBox + Kali Linux) against authorised practice targets only. No company or client data is stored in this repository.
