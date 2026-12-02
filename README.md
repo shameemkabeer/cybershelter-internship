@@ -13,6 +13,7 @@
 |---|---|---|
 | [Week 1](week-1/) | OS & Hardware Deep Dive | Completed |
 | [Week 2](week-2/) | Networking Fundamentals | Completed |
+| [Week 3](week-3/) | Scripting, Automation & Version Control | In progress |
 
 ### Week 1 — OS & Hardware Deep Dive
 | Day | Topic |
@@ -35,5 +36,10 @@
 | [Day 12](week-2/day-12/) | Wireshark & Packet Analysis — report & lecture notes |
 | [Day 13](week-2/day-13/) | Network Services, Ports & Nmap |
 | [Final Report](week-2/final-submission/) | Week 2 consolidated summary |
+
+### Week 3 — Scripting, Automation & Version Control
+| Day | Topic |
+|---|---|
+| [Day 15](week-3/day-15/) | Bash Scripting Fundamentals — report & lecture notes |
 
 All work is done in a personal lab (VirtualBox + Kali Linux) against authorised practice targets only. No company or client data is stored in this repository.
