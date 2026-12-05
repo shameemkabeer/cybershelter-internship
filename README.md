@@ -43,5 +43,6 @@
 | [Day 15](week-3/day-15/) | Bash Scripting Fundamentals — report, lecture notes & 5 scripts |
 | [Day 16](week-3/day-16/) | Bash Scripting for Security Tasks — report, lecture notes & recon script |
 | [Day 17](week-3/day-17/) | Python Fundamentals I — report & 5 Python programs |
+| [Day 18](week-3/day-18/) | Python Fundamentals II — report & IP validator CLI tool |
 
 All work is done in a personal lab (VirtualBox + Kali Linux) against authorised practice targets only. No company or client data is stored in this repository.
