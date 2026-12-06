@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Output directories produced by the practical scripts
+recon_output/
+output/
+
+# Log files
+*.log
+
+# Packet captures - large, and may contain live traffic
+*.pcap
+*.pcapng
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
