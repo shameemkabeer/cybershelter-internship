@@ -45,5 +45,6 @@
 | [Day 17](week-3/day-17/) | Python Fundamentals I — report & 5 Python programs |
 | [Day 18](week-3/day-18/) | Python Fundamentals II — report & IP validator CLI tool |
 | [Day 19](week-3/day-19/) | Git & Version Control — report, lecture notes, .gitignore & branch workflow |
+| [Day 20](week-3/day-20/) | REST APIs & JSON — report & API report tool |
 
 All work is done in a personal lab (VirtualBox + Kali Linux) against authorised practice targets only. No company or client data is stored in this repository.
