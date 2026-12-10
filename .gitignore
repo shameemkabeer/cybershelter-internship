@@ -15,6 +15,12 @@ output/
 *.pcap
 *.pcapng
 
+# Private keys and certificate material - never commit a private key
+*.key
+*.pem
+*.p12
+*.pfx
+
 # Editor and OS files
 .vscode/
 .idea/
