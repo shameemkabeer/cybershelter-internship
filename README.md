@@ -13,7 +13,8 @@
 |---|---|---|
 | [Week 1](week-1/) | OS & Hardware Deep Dive | Completed |
 | [Week 2](week-2/) | Networking Fundamentals | Completed |
-| [Week 3](week-3/) | Scripting, Automation & Version Control | In progress |
+| [Week 3](week-3/) | Scripting, Automation & Version Control | Completed |
+| [Week 4](week-4/) | Security Fundamentals | In progress |
 
 ### Week 1 — OS & Hardware Deep Dive
 | Day | Topic |
@@ -29,8 +30,8 @@
 ### Week 2 — Networking Fundamentals
 | Day | Topic |
 |---|---|
-| [Day 8](week-2/day-8/) | OSI & TCP/IP Models — report, handwritten notes & encapsulation animation |
-| [Day 9](week-2/day-9/) | IP Addressing & Subnetting |
+| [Day 8](week-2/day-08/) | OSI & TCP/IP Models — report, handwritten notes & encapsulation animation |
+| [Day 9](week-2/day-09/) | IP Addressing & Subnetting |
 | [Day 10](week-2/day-10/) | Routing, Switching, ARP & VLANs |
 | [Day 11](week-2/day-11/) | DNS & DHCP Deep Dive — report & lecture notes |
 | [Day 12](week-2/day-12/) | Wireshark & Packet Analysis — report & lecture notes |
@@ -46,5 +47,11 @@
 | [Day 18](week-3/day-18/) | Python Fundamentals II — report & IP validator CLI tool |
 | [Day 19](week-3/day-19/) | Git & Version Control — report, lecture notes, .gitignore & branch workflow |
 | [Day 20](week-3/day-20/) | REST APIs & JSON — report & API report tool |
+
+### Week 4 — Security Fundamentals
+| Day | Topic |
+|---|---|
+| [Day 22](week-4/day-22/) | CIA Triad, AAA & Core Security Principles — report & lecture notes |
+| [Day 23](week-4/day-23/) | Cryptography — Hashing, Encryption, PKI & TLS — report & lecture notes |
 
 All work is done in a personal lab (VirtualBox + Kali Linux) against authorised practice targets only. No company or client data is stored in this repository.
