@@ -53,5 +53,8 @@
 |---|---|
 | [Day 22](week-4/day-22/) | CIA Triad, AAA & Core Security Principles — report & lecture notes |
 | [Day 23](week-4/day-23/) | Cryptography — Hashing, Encryption, PKI & TLS — report & lecture notes |
+| [Day 24](week-4/day-24/) | Authentication, MFA, Kerberos & OAuth 2.0 — report & lecture notes |
+| [Day 25](week-4/day-25/) | Malware Types, Social Engineering & MITRE ATT&CK — report & lecture notes |
+| [Day 26](week-4/day-26/) | The Four Career Tracks — research & self-assessment |
 
 All work is done in a personal lab (VirtualBox + Kali Linux) against authorised practice targets only. No company or client data is stored in this repository.
