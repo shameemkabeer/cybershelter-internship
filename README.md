@@ -56,5 +56,6 @@
 | [Day 24](week-4/day-24/) | Authentication, MFA, Kerberos & OAuth 2.0 — report & lecture notes |
 | [Day 25](week-4/day-25/) | Malware Types, Social Engineering & MITRE ATT&CK — report & lecture notes |
 | [Day 26](week-4/day-26/) | The Four Career Tracks — research & self-assessment |
+| [Day 27](week-4/day-27/) | Cloud Fundamentals & the Shared Responsibility Model — report & certificate |
 
 All work is done in a personal lab (VirtualBox + Kali Linux) against authorised practice targets only. No company or client data is stored in this repository.
